@@ -1,0 +1,215 @@
+{
+  "split": {
+    "train_rows": 5634,
+    "test_rows": 1409,
+    "train_churn_rate": 0.2653532126375577,
+    "test_churn_rate": 0.2654364797728886
+  },
+  "logistic_regression": {
+    "roc_auc": 0.8417318969748638,
+    "accuracy": 0.7381121362668559,
+    "precision": 0.504302925989673,
+    "recall": 0.7834224598930482,
+    "f1": 0.6136125654450262,
+    "cv_roc_auc_mean": 0.8459123412873616,
+    "cv_roc_auc_std": 0.012429428773555028,
+    "cv_roc_auc_folds": [
+      0.846977848868208,
+      0.8253699933756644,
+      0.8415572035609842,
+      0.8626439985135638,
+      0.8530126621183873
+    ]
+  },
+  "dummy_baseline": {
+    "roc_auc": 0.5,
+    "accuracy": 0.7345635202271115,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "cv_roc_auc_mean": 0.5,
+    "cv_roc_auc_std": 0.0
+  },
+  "confusion_matrix": {
+    "tn": 747,
+    "fp": 288,
+    "fn": 81,
+    "tp": 293
+  },
+  "out_of_fold_roc_auc": 0.8449192809336222,
+  "tier_cutoffs": {
+    "medium": 0.35,
+    "high": 0.65
+  },
+  "risk_tiers": {
+    "Low": {
+      "customers": 3208,
+      "churned": 169,
+      "churn_rate": 0.05268079800498753,
+      "monthly_revenue": 179757.0,
+      "churned_monthly_revenue": 11326.0,
+      "active_monthly_revenue": 168431.0
+    },
+    "Medium": {
+      "customers": 1753,
+      "churned": 463,
+      "churn_rate": 0.26411865373645177,
+      "monthly_revenue": 112972.35,
+      "churned_monthly_revenue": 29763.850000000002,
+      "active_monthly_revenue": 83208.5
+    },
+    "High": {
+      "customers": 2082,
+      "churned": 1237,
+      "churn_rate": 0.5941402497598463,
+      "monthly_revenue": 163387.25,
+      "churned_monthly_revenue": 98041.0,
+      "active_monthly_revenue": 65346.25
+    }
+  },
+  "revenue": {
+    "total_customers": 7043,
+    "total_mrr": 456116.6,
+    "churned_customers": 1869,
+    "churned_mrr": 139130.85,
+    "churned_mrr_share": 0.3050335155528214,
+    "active_high_risk_customers": 845,
+    "active_high_risk_mrr": 65346.25,
+    "active_high_risk_mrr_share": 0.14326654631732325
+  },
+  "overall_churn_rate": 0.2653698707936959,
+  "segments": {
+    "contract": {
+      "Month-to-month": {
+        "customers": 3875,
+        "churned": 1655,
+        "churn_rate": 0.4270967741935484
+      },
+      "One year": {
+        "customers": 1473,
+        "churned": 166,
+        "churn_rate": 0.11269517990495587
+      },
+      "Two year": {
+        "customers": 1695,
+        "churned": 48,
+        "churn_rate": 0.02831858407079646
+      }
+    },
+    "internet_service": {
+      "DSL": {
+        "customers": 2421,
+        "churned": 459,
+        "churn_rate": 0.1895910780669145
+      },
+      "Fiber optic": {
+        "customers": 3096,
+        "churned": 1297,
+        "churn_rate": 0.4189276485788114
+      },
+      "No": {
+        "customers": 1526,
+        "churned": 113,
+        "churn_rate": 0.07404980340760157
+      }
+    },
+    "payment_method": {
+      "Bank transfer (automatic)": {
+        "customers": 1544,
+        "churned": 258,
+        "churn_rate": 0.16709844559585493
+      },
+      "Credit card (automatic)": {
+        "customers": 1522,
+        "churned": 232,
+        "churn_rate": 0.15243101182654403
+      },
+      "Electronic check": {
+        "customers": 2365,
+        "churned": 1071,
+        "churn_rate": 0.4528541226215645
+      },
+      "Mailed check": {
+        "customers": 1612,
+        "churned": 308,
+        "churn_rate": 0.19106699751861042
+      }
+    },
+    "tenure_band": {
+      "0-12 months": {
+        "customers": 2186,
+        "churned": 1037,
+        "churn_rate": 0.47438243366880145
+      },
+      "13-24 months": {
+        "customers": 1024,
+        "churned": 294,
+        "churn_rate": 0.287109375
+      },
+      "25-48 months": {
+        "customers": 1594,
+        "churned": 325,
+        "churn_rate": 0.2038895859473024
+      },
+      "49-60 months": {
+        "customers": 832,
+        "churned": 120,
+        "churn_rate": 0.14423076923076922
+      },
+      "61-72 months": {
+        "customers": 1407,
+        "churned": 93,
+        "churn_rate": 0.06609808102345416
+      }
+    },
+    "addon_services": {
+      "0": {
+        "customers": 2219,
+        "churned": 475,
+        "churn_rate": 0.21406038756196485
+      },
+      "1": {
+        "customers": 966,
+        "churned": 442,
+        "churn_rate": 0.4575569358178054
+      },
+      "2": {
+        "customers": 1033,
+        "churned": 370,
+        "churn_rate": 0.35818005808325265
+      },
+      "3": {
+        "customers": 1118,
+        "churned": 306,
+        "churn_rate": 0.2737030411449016
+      },
+      "4": {
+        "customers": 852,
+        "churned": 190,
+        "churn_rate": 0.22300469483568075
+      },
+      "5": {
+        "customers": 571,
+        "churned": 71,
+        "churn_rate": 0.1243432574430823
+      },
+      "6": {
+        "customers": 284,
+        "churned": 15,
+        "churn_rate": 0.0528169014084507
+      }
+    },
+    "senior_citizen": {
+      "0": {
+        "customers": 5901,
+        "churned": 1393,
+        "churn_rate": 0.23606168446026096
+      },
+      "1": {
+        "customers": 1142,
+        "churned": 476,
+        "churn_rate": 0.4168126094570928
+      }
+    }
+  }
+}
